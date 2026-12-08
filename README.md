@@ -51,5 +51,5 @@ This project is licensed under the [MIT License](LICENSE).
 ## 🙋 Author
 https://www.linkedin.com/in/sarif-shaikh
 
-Thank you for checking out Train Dates Checker!
+Thank you for checking out.
 If you enjoyed using it, consider giving the repo a ⭐ on GitHub — it really helps support the project 🚆💙
